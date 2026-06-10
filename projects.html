@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المشاريع | وَسَط للاستثمار</title>
+  <meta name="description" content="منصة عربية ذكية تساعد المستثمرين على اكتشاف فرص الاستثمار في السعودية والتواصل مع رواد الأعمال." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="logo" href="index.html" aria-label="منصة وسط للاستثمار">
+      <div class="logo-mark">و</div>
+      <span>وَسَط للاستثمار<small>فرص سعودية بذكاء</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="projects.html">المشاريع</a></li>
+        <li><a href="guide.html">دليل الاستثمار</a></li>
+        <li><a href="chat.html">الشات</a></li>
+        <li><a href="dashboard.html">لوحة المستثمر</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn-outline" href="login.html">دخول</a>
+      <a class="btn" href="signup.html">ابدأ الآن</a>
+    </div>
+  </div>
+</header>
+
+
+<main class="page">
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-title"><span class="badge">سوق الفرص</span><h2>استكشف مشاريع قابلة للاستثمار</h2><p>ابحث حسب القطاع، المدينة، رأس المال، ومستوى المخاطر. كل بطاقة مصممة لتكون واضحة للمستثمر.</p></div>
+      </div>
+      <div class="filters">
+        <input id="searchInput" placeholder="ابحث عن مشروع أو مدينة..." />
+        <select id="sectorFilter"><option value="all">كل القطاعات</option><option value="تقنية مالية">تقنية مالية</option><option value="لوجستيات">لوجستيات</option><option value="طاقة">طاقة</option><option value="سياحة">سياحة</option><option value="زراعة">زراعة</option></select>
+        <select id="riskFilter"><option value="all">كل المخاطر</option><option value="منخفض">منخفض</option><option value="متوسط">متوسط</option><option value="مرتفع">مرتفع</option></select>
+        <select id="capitalFilter"><option value="all">كل الميزانيات</option><option value="low">أقل من 250 ألف</option><option value="mid">250 ألف - 750 ألف</option><option value="high">أكثر من 750 ألف</option></select>
+      </div>
+      <div class="projects-layout">
+        <aside class="side-panel card">
+          <h3>مرشح ذكي سريع</h3>
+          <p>اكتب ميزانيتك واختر اهتمامك لتحصل على اقتراح مناسب.</p>
+          <div class="form">
+            <div class="field"><label>رأس المال بالريال</label><input type="number" id="recBudget" placeholder="مثال: 350000"></div>
+            <div class="field"><label>القطاع المفضل</label><select id="recSector"><option>تقنية مالية</option><option>لوجستيات</option><option>طاقة</option><option>سياحة</option><option>زراعة</option></select></div>
+            <button class="btn" id="recommendBtn">اقترح مشروعاً</button>
+            <div id="recommendResult" class="notice">ستظهر النتيجة هنا.</div>
+          </div>
+          <hr style="border-color:var(--line);opacity:.6;width:100%">
+          <h3>حاسبة عائد تقديرية</h3>
+          <div class="form">
+            <div class="field"><label>المبلغ المستثمر</label><input type="number" id="calcAmount" placeholder="500000"></div>
+            <div class="field"><label>نسبة عائد متوقعة %</label><input type="number" id="calcRate" placeholder="12"></div>
+            <button class="btn-outline" id="calcBtn">احسب</button>
+            <div class="calculator-output" id="calcOutput">—</div>
+            <div class="small-note">الحاسبة تقديرية فقط وليست ضماناً للعائد.</div>
+          </div>
+        </aside>
+        <div>
+          <div class="grid-3" id="projectsGrid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html"><div class="logo-mark">و</div><span>وَسَط للاستثمار<small>منصة تجريبية لمشاريع السعودية</small></span></a>
+        <p>منصة عربية تساعد المستثمر على فهم الفرص، مقارنة المشاريع، والتواصل مع رواد الأعمال بطريقة منظمة وواضحة.</p>
+      </div>
+      <div><h4>المنصة</h4><a href="projects.html">المشاريع</a><a href="dashboard.html">لوحة المستثمر</a><a href="chat.html">الشات</a></div>
+      <div><h4>المعلومات</h4><a href="guide.html">دليل الاستثمار</a><a href="index.html#faq">الأسئلة الشائعة</a><a href="index.html#sectors">القطاعات</a></div>
+      <div><h4>تنبيه</h4><p>المحتوى داخل هذا الموقع نموذج تعليمي/تجريبي وليس نصيحة مالية أو قانونية رسمية.</p></div>
+    </div>
+    <div class="copyright"><span>© 2026 وَسَط للاستثمار. جميع الحقوق محفوظة.</span><span>HTML • CSS • JavaScript</span></div>
+  </div>
+</footer>
+<div class="ai-widget">
+  <button class="ai-button" id="aiButton" title="المساعد الذكي">✦</button>
+  <div class="ai-panel" id="aiPanel">
+    <header><b>مساعد وَسَط الذكي</b><div class="small-note">اسأل عن مشروع، قطاع، أو رأس المال المناسب</div></header>
+    <div class="ai-body" id="aiBody"><div class="reply">مرحباً 👋 أخبرني بميزانيتك واهتمامك، وسأقترح لك نوع مشروع مناسب داخل السعودية.</div></div>
+    <div class="ai-send"><input id="aiInput" placeholder="مثال: عندي 300 ألف وأحب التقنية"><button id="aiSend">إرسال</button></div>
+  </div>
+</div>
+<script src="assets/js/main.js"></script>
+
+
+</body>
+</html>

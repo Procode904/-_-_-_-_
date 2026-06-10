@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة المستثمر | وَسَط للاستثمار</title>
+  <meta name="description" content="منصة عربية ذكية تساعد المستثمرين على اكتشاف فرص الاستثمار في السعودية والتواصل مع رواد الأعمال." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a class="logo" href="index.html" aria-label="منصة وسط للاستثمار">
+      <div class="logo-mark">و</div>
+      <span>وَسَط للاستثمار<small>فرص سعودية بذكاء</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="projects.html">المشاريع</a></li>
+        <li><a href="guide.html">دليل الاستثمار</a></li>
+        <li><a href="chat.html">الشات</a></li>
+        <li><a href="dashboard.html">لوحة المستثمر</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn-outline" href="login.html">دخول</a>
+      <a class="btn" href="signup.html">ابدأ الآن</a>
+    </div>
+  </div>
+</header>
+
+
+<main class="container dashboard-layout">
+  <aside class="sidebar">
+    <a class="active" href="dashboard.html">📊 نظرة عامة</a>
+    <a href="projects.html">💼 المشاريع المقترحة</a>
+    <a href="chat.html">💬 الرسائل</a>
+    <a href="guide.html">📚 دليل الاستثمار</a>
+    <a href="login.html">🚪 تسجيل الخروج</a>
+  </aside>
+  <section class="dash-main">
+    <div class="card">
+      <span class="badge">لوحة المستثمر</span>
+      <h1>أهلاً <span id="dashName">بك</span>، هذه فرصتك التالية</h1>
+      <p class="small-note">لوحة تعرض ملخصاً للمشاريع، القطاعات المفضلة، والرسائل المهمة من رواد الأعمال.</p>
+    </div>
+    <div class="kpi-grid">
+      <div class="card kpi"><span>مشاريع محفوظة</span><b>8</b><p>فرص تحتاج مراجعة</p></div>
+      <div class="card kpi"><span>رسائل جديدة</span><b>5</b><p>من رواد الأعمال</p></div>
+      <div class="card kpi"><span>مطابقة الاهتمام</span><b>92%</b><p>حسب ملفك</p></div>
+      <div class="card kpi"><span>مستوى المخاطر</span><b>متوسط</b><p>للمحفظة التجريبية</p></div>
+    </div>
+    <div class="grid-2">
+      <section class="card">
+        <h2>توزيع الاهتمام حسب القطاع</h2>
+        <div class="chart">
+          <div class="bar" style="height:80%"><span>تقنية</span></div>
+          <div class="bar" style="height:58%"><span>لوجستيات</span></div>
+          <div class="bar" style="height:44%"><span>سياحة</span></div>
+          <div class="bar" style="height:66%"><span>طاقة</span></div>
+          <div class="bar" style="height:36%"><span>زراعة</span></div>
+        </div>
+      </section>
+      <section class="card">
+        <h2>تنبيهات ذكية</h2>
+        <div class="timeline">
+          <div class="timeline-item"><b>فرصة مناسبة:</b> مشروع الدفع الرقمي مناسب لرأس المال المتوسط.</div>
+          <div class="timeline-item"><b>مهمة:</b> اطلب نموذج الإيرادات من رائد الأعمال قبل الاجتماع.</div>
+          <div class="timeline-item"><b>معلومة:</b> قارن دائماً بين العائد المتوقع والمخاطر التشغيلية.</div>
+        </div>
+      </section>
+    </div>
+    <section class="card">
+      <div class="section-head"><div class="section-title"><h2>أفضل 3 مشاريع مطابقة</h2><p>ترشيحات مبنية على القطاع والميزانية المخزنة في حسابك التجريبي.</p></div><a class="btn-outline" href="projects.html">عرض المزيد</a></div>
+      <div class="grid-3" id="dashProjects"></div>
+    </section>
+  </section>
+</main>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html"><div class="logo-mark">و</div><span>وَسَط للاستثمار<small>منصة تجريبية لمشاريع السعودية</small></span></a>
+        <p>منصة عربية تساعد المستثمر على فهم الفرص، مقارنة المشاريع، والتواصل مع رواد الأعمال بطريقة منظمة وواضحة.</p>
+      </div>
+      <div><h4>المنصة</h4><a href="projects.html">المشاريع</a><a href="dashboard.html">لوحة المستثمر</a><a href="chat.html">الشات</a></div>
+      <div><h4>المعلومات</h4><a href="guide.html">دليل الاستثمار</a><a href="index.html#faq">الأسئلة الشائعة</a><a href="index.html#sectors">القطاعات</a></div>
+      <div><h4>تنبيه</h4><p>المحتوى داخل هذا الموقع نموذج تعليمي/تجريبي وليس نصيحة مالية أو قانونية رسمية.</p></div>
+    </div>
+    <div class="copyright"><span>© 2026 وَسَط للاستثمار. جميع الحقوق محفوظة.</span><span>HTML • CSS • JavaScript</span></div>
+  </div>
+</footer>
+<div class="ai-widget">
+  <button class="ai-button" id="aiButton" title="المساعد الذكي">✦</button>
+  <div class="ai-panel" id="aiPanel">
+    <header><b>مساعد وَسَط الذكي</b><div class="small-note">اسأل عن مشروع، قطاع، أو رأس المال المناسب</div></header>
+    <div class="ai-body" id="aiBody"><div class="reply">مرحباً 👋 أخبرني بميزانيتك واهتمامك، وسأقترح لك نوع مشروع مناسب داخل السعودية.</div></div>
+    <div class="ai-send"><input id="aiInput" placeholder="مثال: عندي 300 ألف وأحب التقنية"><button id="aiSend">إرسال</button></div>
+  </div>
+</div>
+<script src="assets/js/main.js"></script>
+
+<script src="assets/js/dashboard.js"></script>
+</body>
+</html>
